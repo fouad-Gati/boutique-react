@@ -69,3 +69,22 @@
   background: #222;
   color: #fff;
 }
+.filtre {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filtre button {
+  padding: 6px 14px;
+  border: 1px solid #2563eb;
+  background: #ffffff;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.filtre button.actif {
+  background: #2563eb;
+  color: #ffffff;
+}

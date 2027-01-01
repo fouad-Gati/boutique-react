@@ -14,15 +14,17 @@ const Panier = ({ articles, onSupprimer }) => {
           <li key={a.id}>
             <span>{a.title}</span>
             <span>{formatPrix(a.price)}</span>
-            <button onClick={() => onSupprimer(a.id)}>Supprimer</button>
+            <button type="button" onClick={() => onSupprimer(a.id)}>
+              Supprimer
+            </button>
           </li>
         ))}
       </ul>
-      <p><strong>Total : {formatPrix(total)}</strong></p>
+      <p>
+        <strong>Total : {formatPrix(total)}</strong>
+      </p>
     </div>
   );
 };
-git add .
-git commit -m "Étape 6 : panier"
-git push
+
 export default Panier;
