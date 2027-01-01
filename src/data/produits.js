@@ -12,3 +12,5 @@ const produits = [
 ];
 
 export default produits;
+export const categories = ["beauty", "fragrances", "groceries"];
+
