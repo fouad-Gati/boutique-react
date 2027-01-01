@@ -22,7 +22,5 @@ const Panier = ({ articles, onSupprimer }) => {
     </div>
   );
 };
-git add .
-git commit -m "Étape 6 : panier"
-git push
+
 export default Panier;
