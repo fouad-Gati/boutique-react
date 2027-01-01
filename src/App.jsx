@@ -8,6 +8,7 @@ import Panier from "./components/Panier";
 import CategoryFilter from "./components/CategoryFilter";
 import BarreRecherche from "./components/BarreRecherche";
 import produits, { categories } from "./data/produits";
+import FormulaireContact from "./components/FormulaireContact";
 
 const App = () => {
   const [panier, setPanier] = useState([]);
@@ -61,6 +62,9 @@ const App = () => {
 
       <Section titre="Mon panier">
         <Panier articles={panier} onSupprimer={supprimerDuPanier} />
+      </Section>
+      <Section titre="Contactez-nous">
+        <FormulaireContact />
       </Section>
 
       <Footer />
