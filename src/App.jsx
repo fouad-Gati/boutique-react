@@ -4,13 +4,19 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Section from "./components/Section";
 import ProductList from "./components/ProductList";
+import Panier from "./components/Panier";
 import produits from "./data/produits";
 
 const App = () => {
   const [panier, setPanier] = useState([]);
 
   const ajouterAuPanier = (produit) => {
+    if (panier.some((p) => p.id === produit.id)) return;
     setPanier([...panier, produit]);
+  };
+
+  const supprimerDuPanier = (id) => {
+    setPanier(panier.filter((p) => p.id !== id));
   };
 
   return (
@@ -19,9 +25,12 @@ const App = () => {
       <Section titre="Nos produits">
         <ProductList produits={produits} onAjouter={ajouterAuPanier} />
       </Section>
+      <Section titre="Mon panier">
+        <Panier articles={panier} onSupprimer={supprimerDuPanier} />
+      </Section>
       <Footer />
     </>
   );
 };
 
-export default App; 
+export default App;
