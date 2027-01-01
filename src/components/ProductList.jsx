@@ -23,5 +23,5 @@ const ProductList = ({ produits, onAjouter, favoris, onFavori }) => {
     </div>
   );
 };
-
+export const categories = ["beauty", "fragrances", "groceries"];
 export default ProductList;
