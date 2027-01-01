@@ -11,4 +11,5 @@ const produits = [
   { id: 10, title: "Apple", category: "groceries", price: 1.99, discountPercentage: 8.15, stock: 8, thumbnail: "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp" },
 ];
 
+export const categories = ["beauty", "fragrances", "groceries"];
 export default produits;
