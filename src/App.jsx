@@ -7,8 +7,9 @@ import ProductList from "./components/ProductList";
 import Panier from "./components/Panier";
 import CategoryFilter from "./components/CategoryFilter";
 import BarreRecherche from "./components/BarreRecherche";
-import produits, { categories } from "./data/produits";
 import FormulaireContact from "./components/FormulaireContact";
+import FormulaireCommande from "./components/FormulaireCommande";
+import produits, { categories } from "./data/produits";
 
 const App = () => {
   const [panier, setPanier] = useState([]);
@@ -23,6 +24,10 @@ const App = () => {
 
   const supprimerDuPanier = (id) => {
     setPanier(panier.filter((p) => p.id !== id));
+  };
+
+  const viderPanier = () => {
+    setPanier([]);
   };
 
   const basculerFavori = (id) => {
@@ -63,6 +68,11 @@ const App = () => {
       <Section titre="Mon panier">
         <Panier articles={panier} onSupprimer={supprimerDuPanier} />
       </Section>
+
+      <Section titre="Passer la commande">
+        <FormulaireCommande articles={panier} onViderPanier={viderPanier} />
+      </Section>
+
       <Section titre="Contactez-nous">
         <FormulaireContact />
       </Section>
